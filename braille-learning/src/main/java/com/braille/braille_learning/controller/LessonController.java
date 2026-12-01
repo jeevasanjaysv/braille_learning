@@ -21,8 +21,8 @@ import java.util.List;
 @RequestMapping("/api/lessons")
 public class LessonController {
 
-    private final LessonService lessonService;
-    private final LessonProgressService lessonProgressService;
+    private  LessonService lessonService;
+    private  LessonProgressService lessonProgressService;
 
     public LessonController(LessonService lessonService, LessonProgressService lessonProgressService) {
         this.lessonService = lessonService;
